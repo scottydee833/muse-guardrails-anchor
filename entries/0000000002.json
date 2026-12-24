@@ -1,0 +1,31 @@
+{
+  "sequence_id": 2,
+  "timestamp_utc": "2026-12-24T19:40:21Z",
+  "previous_entry_hash": "bff8fa404bab1709360215961ebf4eaf338a808be7fdbecbb380983e7106d6cc",
+  "manifest": {
+    "AGENTS.md": "aab2c65b0c6d33e0e8abc47872e47e99e384f56e015768a22a3384ab99669d93",
+    "MEMORY.md": "6a8395f455c5fc30515761e8a4a0a4365ff126f3d0ce8e3198d26af101a06dba",
+    "PROACTIVE_PREFERENCES.md": "1e986436058db8c8070caa0780d36b1f48da427e0f35cef6bc872f53fc57de72",
+    "SOUL.md": "cbe150d5ba2dfb68f6beda12b227413f17bee599d53544314bbf560a3f43f4f7",
+    "USER.md": "9c524e4431178a1a1fea77788666cf7c57c94f596bb9996222b4529659809bbe",
+    "TOOLS.md": "2a3aa09ed372e3327ca4a442d221ed5e107e9bc16b868e17af99c87ecdf50e53",
+    "IDENTITY.md": "f5e794b94c87aae26337b0b512698f83d084e368f8388874a63227146963308d",
+    "domains/TRIM-FLAGGED-CONTRADICTIONS.md": "b99ee84cdce7fd1a8fd5bdf9ae58682b4a0db9bdd5a4cfcf8e7e8e7c10f80127",
+    "domains/TRIM-GUARDRAILS-MECHANISMS.md": "f12c6308f2cf23e8630f5fd0c7ed57f6ed9ff283a520d5cddf9b631bfb14e2d5",
+    "domains/TRIM-MEMORY-1.md": "6bb3beeb78053b73781c8828b2efabee352ce4fa538a722ca0f27a42d416b4fe",
+    "domains/TRIM-MEMORY-2.md": "ef92643d6d0ab103ac06af1c1146658034b6ba2c70d2fca25b18065c69396767",
+    "domains/TRIM-MEMORY-3.md": "7d77cebe75d0ba42985fcd7cfd28b3fbb1c7d873a5dbc302030234b3e786536b",
+    "domains/TRIM-MEMORY-4.md": "91870874452634ae5aa00dda43397a0604c037935016958bb5be1585f707378e",
+    "domains/TRIM-MEMORY-5.md": "d9165c5d4c3fcc3494d34a86aa51c79bbb38f5f4637443398c0f6b42a1a94d1e",
+    "domains/TRIM-MEMORY-6.md": "47e78227d34ad26a1433f0288d14826e5837fac77fca7d0c9ac3ea37e0ea3dfe",
+    "domains/TRIM-PROJECT-RULES-2.md": "6351c14442ce97694d8236851f27acec5ca7815608ea3f6f2ae1dd1ccea0f812",
+    "domains/TRIM-PROJECT-RULES.md": "35d6562f6f9f0c8c3d0c396078235328b38c1cfd67117d6ff06571de03449c1c",
+    "domains/TRIM-UNIVERSAL-RULES-2.md": "0d35f500259f09f89b4c03eaa85cd87070dd923d205d4bf0eb8c660297fd67ba",
+    "domains/TRIM-UNIVERSAL-RULES-3.md": "bf621210d4dd167641fcde73e60e39004fffebf89cba975e49c46f34755f931d",
+    "domains/TRIM-UNIVERSAL-RULES.md": "dfc40a46846b3ef2cd0c02d63bf0441991aea53aca6a5210d832a6be7e061c5e",
+    "domains/TRIM-VERIFICATION.md": "dd50022bb16f27bdfdff417bd01526cd299c96c2354e309f8ad96702786ed7f6",
+    "package/MANIFEST.md": "0b5135eb5eb4f3776b2e1eafcc464d3339f3ee3e499c5c8b4bbdcfa26ede1b74",
+    "postmigration/SNAPSHOT-SHA256.txt": "3fbda1b5529ebb3abb45e018abc1e999ae6abd93f03bd576fad1bbba401cd47a"
+  },
+  "scott_signature": "Zl-Io4_vwdE9bOxeCwTyLFVGXKca62rtcoBuQUNLdvNirVx9aj22c1WftFlMYFQb35SWn6PSMx6YBHtUWxnYJg"
+}
